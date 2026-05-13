@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use scDPF in your research, please cite:"
+type: software
+title: "scDPF: Scalable rare cell detection through multi-resolution manifold learning and adaptive density peak finding"
+version: 1.0.0
+authors:
+  - family-names: Mohammadi
+    given-names: Hossein
+    email: mohammadi.5@wright.edu
+    affiliation: Wright State University
+    orcid: "https://orcid.org/0009-0001-5805-9262"
+  - family-names: Baranpouyan
+    given-names: Maziyar
+    affiliation: Accenture Technology Labs
+  - family-names: Krishnaprasad
+    given-names: Thirunarayan
+    affiliation: Wright State University
+  - family-names: Torabi Goudarzi
+    given-names: Hojjat
+    affiliation: Oregon State University
+preferred-citation:
+  type: article
+  title: "scDPF: Scalable rare cell detection through multi-resolution manifold learning and adaptive density peak finding"
+  authors:
+    - family-names: Mohammadi
+      given-names: Hossein
+    - family-names: Baranpouyan
+      given-names: Maziyar
+    - family-names: Krishnaprasad
+      given-names: Thirunarayan
+    - family-names: Torabi Goudarzi
+      given-names: Hojjat
+  journal: "Computers in Biology and Medicine"
+  year: 2025
+  doi: "CIBM-D-26-01023"

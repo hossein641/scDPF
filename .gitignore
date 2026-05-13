@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Results and outputs (not committed — run experiments locally)
+results/
+*.json
+*.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Data files (download instructions in data/README.md)
+data/**/*.h5ad
+data/**/*.h5
+data/**/*.loom
+data/**/*.mtx
+data/**/*.tsv
+data/**/*.tsv.gz
+data/**/*.tar
+data/**/*.tar.gz
+data/**/*.gz
+# Keep the README
+!data/README.md
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
